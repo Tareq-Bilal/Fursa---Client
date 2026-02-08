@@ -1,10 +1,5 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Home from "@/components/layouts/Home/Home";
 
-export default function Home() {
-  return (
-    <div className={styles.page}>
-      <h1 className={styles.title}>Welcome to fursa</h1>
-    </div>
-  );
+export default function Page() {
+  return <Home />;
 }
